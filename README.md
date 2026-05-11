@@ -1,16 +1,27 @@
-## Hi there 👋
+## Hi, I'm Gracia V.
 
-<!--
-**gracia-villarreal/gracia-villarreal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Security practitioner based in San Antonio, TX.
 
-Here are some ideas to get you started:
+```yaml
+focus:       Detection engineering | Threat analysis | Security tooling
+certs:       Security+ | CySA+ | ISC2 CC | CCNA (Sept 2026) | SC-200 (June 2026)
+currently:   Building AI-assisted security detection tools
+portfolio:   zeromagenta.com
+```
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I'm Building
+
+- **ZeroMagenta AI Triage Tool** -- Python pipeline that ingests Sysmon telemetry, triages alerts with AI, and enriches findings with MITRE ATT&CK and D3FEND
+- Email security lab (SPF/DKIM/DMARC configuration and analysis)
+- VoIP security lab (encrypted vs unencrypted SIP traffic analysis)
+
+### Certifications
+- CompTIA Security+ (Dec 2025)
+- CompTIA CySA+ (Jan 2026)
+- ISC2 Certified in Cybersecurity (Apr 2026)
+- CCNA -- Expected Sept 2026
+- SC-200 -- Expected June 2026
+
+### Connect
+- Portfolio: [zeromagenta.com](https://zeromagenta.com)
+- LinkedIn: [Gracia V.](https://linkedin.com/in/graciabella)
