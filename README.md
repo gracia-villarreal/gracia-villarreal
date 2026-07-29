@@ -19,8 +19,7 @@ portfolio:   zeromagenta.com
 - CompTIA Security+ (Dec 2025)
 - CompTIA CySA+ (Jan 2026)
 - ISC2 Certified in Cybersecurity (Apr 2026)
-- CCNA -- Expected Sept 2026
-- SC-200 -- Expected June 2026
+
 
 ### Connect
 - Portfolio: [zeromagenta.com](https://zeromagenta.com)
