@@ -4,7 +4,7 @@ Security practitioner based in San Antonio, TX.
 
 ```yaml
 focus:       Detection engineering | Threat analysis | Security tooling
-certs:       Security+ | CySA+ | ISC2 CC | CCNA (Sept 2026) | SC-200 (June 2026)
+certs:       Security+ | CySA+ | ISC2 CC 
 currently:   Building AI-assisted security detection tools
 portfolio:   zeromagenta.com
 ```
